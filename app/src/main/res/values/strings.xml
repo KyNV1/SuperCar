@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">SuperCar</string>
+    <string name="channel_trip_alert_name">Trip updates</string>
+    <string name="channel_trip_live_name">Live trip card</string>
+    <string name="simulation_notification_title">Following your trip</string>
+</resources>
